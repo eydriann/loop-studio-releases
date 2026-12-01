@@ -1,0 +1,5 @@
+# Installers belong in Releases, not in git history.
+*.exe
+*.blockmap
+latest.yml
+SHA256SUMS.txt
