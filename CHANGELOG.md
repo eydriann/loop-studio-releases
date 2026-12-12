@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1
+
+**Fixed**
+- **Google sign-in on Android:** Signing in with Google on the Android app works. It stopped with a message about scopes in 2.0.0.
+- **Skills is back in Production:** The Skills tab returns with repositories, Load, Update and Sync, AI installations and the UEFN digest.
+
 ## 2.0.0
 
 **New**
