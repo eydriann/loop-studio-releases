@@ -2,11 +2,12 @@
   <img src="docs/images/wordmark.png" alt="Loop Studio" width="420">
 </p>
 
-<p align="center"><b>Plan, build and ship your game projects in one desktop app.</b><br>
+<p align="center"><b>Plan, build and ship your game projects, on Windows and Android.</b><br>
 Made for UEFN creators, and just as useful for Unreal, Unity and Roblox projects.</p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Download the latest version for Windows</b></a>
+  <a href="../../releases/latest"><b>⬇ Windows desktop</b></a>
+  &nbsp;·&nbsp; <a href="../../releases/latest"><b>⬇ Android</b></a>
   &nbsp;·&nbsp; <a href="CHANGELOG.md">What's new</a>
   &nbsp;·&nbsp; <a href="SECURITY.md">Security</a>
 </p>
@@ -28,7 +29,7 @@ Made for UEFN creators, and just as useful for Unreal, Unity and Roblox projects
 | **Editing tools** | Converter, VAT Studio, Item FX, Sprite Sheet Studio and Loop UI Studio. |
 | **Explorer** | A fast file manager with previews. It can also open on its own. |
 
-Loop NEXUS (AI agents) is in **beta** and not available yet.
+**Desktop only:** Explorer, the editing tools that work on local files (Converter, VAT Studio), automations, Loopcut, Skills and AI-app integrations need the Windows app. The Android app has your workspaces, projects, tasks, calendar, library and settings, synced with your account.
 
 <p align="center">
   <img src="docs/images/my-tasks.png" alt="My Tasks with filters" width="49%">
@@ -37,22 +38,41 @@ Loop NEXUS (AI agents) is in **beta** and not available yet.
 
 ## Requirements
 
-- Windows 10 or 11, 64-bit
+- **Desktop:** Windows 10 or 11, 64-bit
+- **Android:** Android 8.0 or later
 - About 1.2 GB of free disk space
 - Optional: a Google account to sync and share workspaces. Loop Studio also works on one PC without an account.
 - Optional: your own Claude, Codex or Antigravity account for AI features.
 
-## Install
+## Download
 
-1. Open the [latest release](../../releases/latest).
-2. Under **Assets**, download `Loop-Studio-Setup-<version>.exe`.
-3. Run it. Loop Studio installs for your Windows account and opens by itself.
+Every release has both apps. Open the [latest release](../../releases/latest) and look under **Assets**:
+
+| App | File |
+| --- | --- |
+| **Windows desktop** | `Loop-Studio-Setup-<version>.exe` |
+| **Android** | `Loop-Studio-<version>.apk` |
+
+The other files (`latest.yml`, `latest.yml.sig.json`, `android.json`, `.blockmap`) are update data the apps read; you don't need them.
+
+## Install on Windows
+
+1. Download `Loop-Studio-Setup-<version>.exe` from the [latest release](../../releases/latest).
+2. Run it. Loop Studio installs and opens by itself.
 
 **"Windows protected your PC"**: the installer is not code-signed with a paid certificate yet, so SmartScreen may warn you. If you downloaded it from this page, choose **More info › Run anyway**.
 
 **Check the file (optional)**: in PowerShell, run `Get-FileHash .\Loop-Studio-Setup-<version>.exe -Algorithm SHA256` and compare it with the SHA-256 in the release notes.
 
-## Updates
+## Install on Android
+
+1. On your phone, open the [latest release](../../releases/latest) and download `Loop-Studio-<version>.apk`.
+2. Open it. If Android asks, allow your browser to install apps, then choose **Install**.
+3. Sign in with Google to see your synced workspaces, or use Loop Studio on the phone only.
+
+The Android app is not in Google Play. To update it, open **Settings › Updates** in the app: it checks this page and offers the newer APK, and Android asks you to confirm the install.
+
+## Desktop updates
 
 From version 1.8.1, Loop Studio updates itself:
 
@@ -65,7 +85,7 @@ From version 1.8.1, Loop Studio updates itself:
 
 ## Your data
 
-- Device-only workspaces stay on your PC.
+- Device-only workspaces stay on that device.
 - Signed-in workspaces sync through Google Firebase and are shared only with their members.
 - Google Drive and GitHub are optional. Loop Studio uses your own accounts, and you can disconnect them at any time.
 - Your AI provider receives only what you send to it.
